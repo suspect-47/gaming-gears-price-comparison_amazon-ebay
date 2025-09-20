@@ -4,7 +4,7 @@
 This project is an **end-to-end data pipeline** that collects, organizes, and analyzes prices and ratings of gaming products (Laptops, Mice, Nintendo Switch, PS5, Xbox) from **Amazon** and **eBay**.  
 It provides **side-by-side comparisons** between marketplaces to support **competitive analysis and consumer insights**.
 
---
+
 
 ## 📌 Objectives
 - **Collect data** on gaming gear from Amazon and eBay (price, product name, ratings).  
