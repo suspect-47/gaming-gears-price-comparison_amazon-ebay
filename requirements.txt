@@ -1,0 +1,15 @@
+
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.2.0
+html5lib>=1.1
+notebook>=7.0.0
+papermill>=2.6.0
+pyyaml>=6.0.1
+python-dateutil>=2.9.0
+# optional for headless JS rendering, uncomment if you add scripts that need it
+# playwright>=1.46.0
+# lxml-html-clean for sanitizing if needed
+lxml-html-clean>=0.1.1
