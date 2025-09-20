@@ -38,7 +38,7 @@ It provides **side-by-side comparisons** between marketplaces to support **compe
      - Head-to-head price comparisons for the same items.  
    - SQL queries (in `sql/analysis.sql`) allow deeper exploration.  
 
----
+--
 
 ## 🛠️ Repository Structure
 ```
@@ -63,7 +63,7 @@ gaming-gears-scraper/
 └─ LICENSE
 ```
 
----
+--
 
 ## 🚀 How to Use
 ### 1. Setup  
@@ -98,12 +98,12 @@ Run queries from `sql/analysis.sql` in SQLite, DuckDB, or any SQL engine.
 
 ---
 
-## 📊 Example Insights
+## 📊 Insights you may derive,
 - **Average PS5 price**: Cheaper on eBay by ~15%.  
 - **Top-rated gaming laptop**: Amazon has more reviews, but eBay often lists at a lower price.  
 - **Biggest price gap**: One Xbox bundle was **$120 cheaper** on Amazon.  
 
----
+--
 
 ## ⏱️ Automation
 The GitHub Actions workflow (`.github/workflows/scrape.yml`) runs daily:  
@@ -111,14 +111,14 @@ The GitHub Actions workflow (`.github/workflows/scrape.yml`) runs daily:
 - Combines data into `data/processed/`.  
 - Commits the latest dataset back to the repo.  
 
----
+--
 
 ## ⚖️ Responsible Use
 - Respect Amazon & eBay Terms of Service.  
 - Add random delays and avoid heavy scraping.  
 - Do not collect personal or sensitive data.  
 
----
+--
 
 ## 🔮 Future Enhancements
 - Price trend dashboards (e.g., Streamlit/Power BI).  
